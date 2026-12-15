@@ -1,0 +1,10 @@
+id,name,model_id,group_id/id,operation,domain
+access_brevo_list_user,brevo.list user,brevo.list,base.group_user,cru,
+access_brevo_list_system,brevo.list system,brevo.list,base.group_system,crud,
+access_brevo_attribute_user,brevo.attribute user,brevo.attribute,base.group_user,r,
+access_brevo_attribute_system,brevo.attribute system,brevo.attribute,base.group_system,crud,
+access_brevo_attribute_mapping_user,brevo.attribute.mapping user,brevo.attribute.mapping,base.group_user,r,
+access_brevo_attribute_mapping_system,brevo.attribute.mapping system,brevo.attribute.mapping,base.group_system,crud,
+access_brevo_sync_log_user,brevo.sync.log user,brevo.sync.log,base.group_user,r,
+access_brevo_sync_log_system,brevo.sync.log system,brevo.sync.log,base.group_system,crud,
+access_brevo_list_wizard_user,brevo.list.wizard user,brevo.list.wizard,base.group_user,crud,

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_partner_view_form_brevo" model="ir.ui.view">
+        <field name="name">res.partner.form.brevo</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Brevo" name="brevo">
+                    <group>
+                        <group>
+                            <field name="brevo_list_ids" widget="many2many_tags" options="{'no_create': True}"/>
+                            <field name="brevo_sync_state" widget="badge"
+                                   decoration-success="brevo_sync_state == 'done'"
+                                   decoration-warning="brevo_sync_state == 'pending'"
+                                   decoration-danger="brevo_sync_state == 'error'"/>
+                            <field name="brevo_error" invisible="brevo_sync_state != 'error'" class="text-danger"/>
+                        </group>
+                        <group>
+                            <field name="brevo_last_sync"/>
+                            <field name="brevo_unsubscribed"/>
+                            <field name="brevo_id" invisible="not brevo_id"/>
+                        </group>
+                    </group>
+                    <button name="action_brevo_sync" type="object" string="Send to Brevo" class="btn-primary" icon="fa-paper-plane"/>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="res_partner_view_list_brevo" model="ir.ui.view">
+        <field name="name">res.partner.list.brevo</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//list" position="inside">
+                <field name="brevo_list_ids" widget="many2many_tags" optional="hide"/>
+                <field name="brevo_sync_state" optional="hide" widget="badge"
+                       decoration-success="brevo_sync_state == 'done'"
+                       decoration-warning="brevo_sync_state == 'pending'"
+                       decoration-danger="brevo_sync_state == 'error'"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="res_partner_view_search_brevo" model="ir.ui.view">
+        <field name="name">res.partner.search.brevo</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_res_partner_filter"/>
+        <field name="arch" type="xml">
+            <xpath expr="//search" position="inside">
+                <field name="brevo_list_ids"/>
+                <separator/>
+                <filter name="brevo_in_list" string="In a Brevo list" domain="[('brevo_list_ids', '!=', False)]"/>
+                <filter name="brevo_error" string="Brevo errors" domain="[('brevo_sync_state', '=', 'error')]"/>
+                <filter name="brevo_unsubscribed" string="Unsubscribed in Brevo" domain="[('brevo_unsubscribed', '=', True)]"/>
+                <group>
+                    <filter name="group_brevo_state" string="Brevo status" context="{'group_by': 'brevo_sync_state'}"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_brevo_partners" model="ir.actions.act_window">
+        <field name="name">Brevo contacts</field>
+        <field name="res_model">res.partner</field>
+        <field name="view_mode">list,kanban,form</field>
+        <field name="context">{'search_default_brevo_in_list': 1}</field>
+    </record>
+
+    <record id="action_server_brevo_sync" model="ir.actions.server">
+        <field name="name">Send to Brevo</field>
+        <field name="model_id" ref="base.model_res_partner"/>
+        <field name="binding_model_id" ref="base.model_res_partner"/>
+        <field name="binding_view_types">list,form</field>
+        <field name="state">code</field>
+        <field name="code">action = records.action_brevo_sync()</field>
+    </record>
+</odoo>

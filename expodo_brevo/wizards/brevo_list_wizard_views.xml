@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="brevo_list_wizard_view_form" model="ir.ui.view">
+        <field name="name">brevo.list.wizard.form</field>
+        <field name="model">brevo.list.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Brevo lists">
+                <group>
+                    <field name="action" widget="radio"/>
+                    <field name="list_ids" widget="many2many_tags" options="{'no_create': True}"/>
+                    <field name="send_now" invisible="action != 'add'"/>
+                    <field name="partner_ids" widget="many2many_tags" readonly="1"/>
+                </group>
+                <footer>
+                    <button name="action_apply" type="object" string="Apply" class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_brevo_list_wizard" model="ir.actions.act_window">
+        <field name="name">Add to a Brevo list</field>
+        <field name="res_model">brevo.list.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="binding_model_id" ref="base.model_res_partner"/>
+        <field name="binding_view_types">list</field>
+    </record>
+</odoo>
