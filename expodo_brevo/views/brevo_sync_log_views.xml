@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="brevo_sync_log_view_list" model="ir.ui.view">
+        <field name="name">brevo.sync.log.list</field>
+        <field name="model">brevo.sync.log</field>
+        <field name="arch" type="xml">
+            <list string="Synchronization log" create="0" edit="0"
+                  decoration-danger="state == 'error'" decoration-warning="state == 'warning'">
+                <field name="create_date"/>
+                <field name="name"/>
+                <field name="record_count"/>
+                <field name="state" widget="badge"
+                       decoration-success="state == 'success'"
+                       decoration-warning="state == 'warning'"
+                       decoration-danger="state == 'error'"/>
+                <field name="message"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="brevo_sync_log_view_form" model="ir.ui.view">
+        <field name="name">brevo.sync.log.form</field>
+        <field name="model">brevo.sync.log</field>
+        <field name="arch" type="xml">
+            <form string="Synchronization log" create="0" edit="0">
+                <sheet>
+                    <group>
+                        <field name="create_date"/>
+                        <field name="name"/>
+                        <field name="state"/>
+                        <field name="record_count"/>
+                        <field name="message"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="brevo_sync_log_view_search" model="ir.ui.view">
+        <field name="name">brevo.sync.log.search</field>
+        <field name="model">brevo.sync.log</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="message"/>
+                <filter name="errors" string="Errors" domain="[('state', 'in', ('error', 'warning'))]"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_brevo_sync_log" model="ir.actions.act_window">
+        <field name="name">Synchronization log</field>
+        <field name="res_model">brevo.sync.log</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

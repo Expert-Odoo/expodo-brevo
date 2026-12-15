@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="brevo_list_view_list" model="ir.ui.view">
+        <field name="name">brevo.list.list</field>
+        <field name="model">brevo.list</field>
+        <field name="arch" type="xml">
+            <list string="Brevo lists">
+                <header>
+                    <button name="action_import_lists" type="object" string="Import lists from Brevo" class="btn-primary" display="always"/>
+                    <button name="action_push_members" type="object" string="Send contacts to Brevo"/>
+                    <button name="action_import_members" type="object" string="Import subscribers"/>
+                </header>
+                <field name="name"/>
+                <field name="folder_name" optional="show"/>
+                <field name="partner_count" string="Odoo contacts" width="130px"/>
+                <field name="brevo_subscriber_count" string="Brevo subscribers" width="150px"/>
+                <field name="brevo_id" optional="hide"/>
+                <field name="last_sync" optional="show" width="180px"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="brevo_list_view_form" model="ir.ui.view">
+        <field name="name">brevo.list.form</field>
+        <field name="model">brevo.list</field>
+        <field name="arch" type="xml">
+            <form string="Brevo list">
+                <header>
+                    <button name="action_create_in_brevo" type="object" string="Create in Brevo" class="btn-primary" invisible="brevo_id"/>
+                    <button name="action_push_members" type="object" string="Send contacts to Brevo" class="btn-primary" invisible="not brevo_id"/>
+                    <button name="action_import_members" type="object" string="Import subscribers from Brevo" invisible="not brevo_id"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_partners" type="object" class="oe_stat_button" icon="fa-users">
+                            <field name="partner_count" widget="statinfo" string="Contacts"/>
+                        </button>
+                    </div>
+                    <widget name="web_ribbon" title="Not in Brevo" bg_color="text-bg-warning" invisible="brevo_id"/>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="e.g. Newsletter"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="folder_name"/>
+                            <field name="brevo_id" invisible="not brevo_id"/>
+                            <field name="active" invisible="1"/>
+                        </group>
+                        <group>
+                            <field name="brevo_subscriber_count"/>
+                            <field name="last_sync"/>
+                            <field name="import_new_contacts"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Contacts" name="contacts">
+                            <field name="partner_ids">
+                                <list>
+                                    <field name="name"/>
+                                    <field name="email"/>
+                                    <field name="phone" optional="show"/>
+                                    <field name="brevo_sync_state" widget="badge"
+                                           decoration-success="brevo_sync_state == 'done'"
+                                           decoration-warning="brevo_sync_state == 'pending'"
+                                           decoration-danger="brevo_sync_state == 'error'"/>
+                                    <field name="brevo_unsubscribed" optional="show"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="brevo_list_view_search" model="ir.ui.view">
+        <field name="name">brevo.list.search</field>
+        <field name="model">brevo.list</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="folder_name"/>
+                <filter name="not_in_brevo" string="Not in Brevo yet" domain="[('brevo_id', '=', 0)]"/>
+                <separator/>
+                <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+                <group>
+                    <filter name="group_folder" string="Brevo folder" context="{'group_by': 'folder_name'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_brevo_list" model="ir.actions.act_window">
+        <field name="name">Brevo lists</field>
+        <field name="res_model">brevo.list</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Import your Brevo lists, or create a new list</p>
+            <p>Enter your API key in Configuration &gt; Settings, then use the "Import lists from Brevo" button.</p>
+        </field>
+    </record>
+</odoo>

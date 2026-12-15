@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_brevo_root" name="Brevo" sequence="45"
+              web_icon="expodo_brevo,static/description/icon.png"
+              groups="base.group_user"/>
+    <menuitem id="menu_brevo_lists" name="Lists" parent="menu_brevo_root" action="action_brevo_list" sequence="10"/>
+    <menuitem id="menu_brevo_contacts" name="Contacts" parent="menu_brevo_root" action="action_brevo_partners" sequence="20"/>
+    <menuitem id="menu_brevo_config" name="Configuration" parent="menu_brevo_root" sequence="90" groups="base.group_system"/>
+    <menuitem id="menu_brevo_settings" name="Settings" parent="menu_brevo_config" action="action_brevo_settings" sequence="10"/>
+    <menuitem id="menu_brevo_mapping" name="Attribute mapping" parent="menu_brevo_config" action="action_brevo_attribute_mapping" sequence="20"/>
+    <menuitem id="menu_brevo_log" name="Synchronization log" parent="menu_brevo_config" action="action_brevo_sync_log" sequence="30"/>
+</odoo>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_brevo" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.brevo</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Brevo" string="Brevo" name="expodo_brevo">
+                    <block title="Connection" name="brevo_connection">
+                        <setting string="Brevo API key" help="In Brevo: your name (top right) &gt; SMTP &amp; API &gt; API keys &gt; Generate a new API key.">
+                            <field name="brevo_api_key" password="True" placeholder="xkeysib-..."/>
+                            <div class="mt8">
+                                <button name="action_brevo_test_connection" type="object" string="Test connection" class="btn-link" icon="oi-arrow-right"/>
+                            </div>
+                        </setting>
+                    </block>
+                    <block title="Synchronization" name="brevo_sync">
+                        <setting help="Modified contacts that belong to a Brevo list are sent to Brevo every 15 minutes.">
+                            <field name="brevo_auto_sync"/>
+                        </setting>
+                        <setting help="Unsubscribed contacts in Brevo are added to the Odoo email blacklist, every hour.">
+                            <field name="brevo_import_unsubscribes"/>
+                        </setting>
+                        <setting help="Fills the Brevo FIRSTNAME and LASTNAME attributes from the contact name.">
+                            <field name="brevo_split_name"/>
+                        </setting>
+                        <setting string="Fields sent to Brevo" help="Choose which Odoo fields go to which Brevo attributes.">
+                            <button name="%(expodo_brevo.action_brevo_attribute_mapping)d" type="action" string="Attribute mapping" class="btn-link" icon="oi-arrow-right"/>
+                        </setting>
+                    </block>
+                    <block title="Go further" name="brevo_pro">
+                        <setting string="Brevo Marketing" help="Campaigns with their statistics in Odoo, campaigns created and sent from Odoo, email activity on each contact, real time unsubscribes and bounces.">
+                            <a href="https://apps.odoo.com/apps/modules/browse?author=Expodo" target="_blank" class="btn-link" role="button"><i class="oi oi-arrow-right"/> Discover the add-on</a>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_brevo_settings" model="ir.actions.act_window">
+        <field name="name">Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_id" ref="res_config_settings_view_form_brevo"/>
+        <field name="view_mode">form</field>
+        <field name="context">{'module': 'expodo_brevo', 'bin_size': False}</field>
+    </record>
+</odoo>

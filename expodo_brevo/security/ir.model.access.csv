@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_brevo_list_user,brevo.list user,model_brevo_list,base.group_user,1,1,1,0
+access_brevo_list_system,brevo.list system,model_brevo_list,base.group_system,1,1,1,1
+access_brevo_attribute_user,brevo.attribute user,model_brevo_attribute,base.group_user,1,0,0,0
+access_brevo_attribute_system,brevo.attribute system,model_brevo_attribute,base.group_system,1,1,1,1
+access_brevo_attribute_mapping_user,brevo.attribute.mapping user,model_brevo_attribute_mapping,base.group_user,1,0,0,0
+access_brevo_attribute_mapping_system,brevo.attribute.mapping system,model_brevo_attribute_mapping,base.group_system,1,1,1,1
+access_brevo_sync_log_user,brevo.sync.log user,model_brevo_sync_log,base.group_user,1,0,0,0
+access_brevo_sync_log_system,brevo.sync.log system,model_brevo_sync_log,base.group_system,1,1,1,1
+access_brevo_list_wizard_user,brevo.list.wizard user,model_brevo_list_wizard,base.group_user,1,1,1,1

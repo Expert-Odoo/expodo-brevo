@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="brevo_attribute_mapping_view_list" model="ir.ui.view">
+        <field name="name">brevo.attribute.mapping.list</field>
+        <field name="model">brevo.attribute.mapping</field>
+        <field name="arch" type="xml">
+            <list string="Attribute mapping" editable="bottom">
+                <header>
+                    <button name="action_load_attributes" type="object" string="Load Brevo attributes" class="btn-primary" display="always"/>
+                </header>
+                <field name="sequence" widget="handle"/>
+                <field name="field_id" options="{'no_create': True, 'no_open': True}"/>
+                <field name="attribute_id" options="{'no_create': True, 'no_open': True}"/>
+                <field name="import_back" width="160px"/>
+                <field name="active" widget="boolean_toggle" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_brevo_attribute_mapping" model="ir.actions.act_window">
+        <field name="name">Attribute mapping</field>
+        <field name="res_model">brevo.attribute.mapping</field>
+        <field name="view_mode">list</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Choose which Odoo fields are sent to Brevo</p>
+            <p>Click "Load Brevo attributes" to read the attributes of your Brevo account. Usual fields are mapped automatically. First name and last name are filled from the contact name.</p>
+        </field>
+    </record>
+
+    <record id="brevo_attribute_view_list" model="ir.ui.view">
+        <field name="name">brevo.attribute.list</field>
+        <field name="model">brevo.attribute</field>
+        <field name="arch" type="xml">
+            <list string="Brevo attributes" create="0">
+                <field name="name"/>
+                <field name="attr_type"/>
+                <field name="category"/>
+            </list>
+        </field>
+    </record>
+</odoo>

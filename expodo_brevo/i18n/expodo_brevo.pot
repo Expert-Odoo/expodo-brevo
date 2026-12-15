@@ -1,0 +1,782 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e-20260324\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 09:18+0000\n"
+"PO-Revision-Date: 2026-12-15 09:18+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_service.py:0
+msgid "%(count)s list(s) found in Brevo, %(created)s new."
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_list.py:0
+#: code:addons/expodo_brevo/models/brevo_service.py:0
+msgid "%(created)s contact(s) created in Odoo."
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_service.py:0
+msgid "%(created)s new list(s)."
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_service.py:0
+msgid "%(done)s contact(s) imported from Brevo, %(created)s created in Odoo."
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_service.py:0
+msgid "%(done)s contact(s) sent to Brevo."
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_service.py:0
+msgid "%(errors)s error(s), see Brevo > Synchronization log."
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_service.py:0
+msgid "%(errors)s error(s)."
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_service.py:0
+msgid "%s attribute(s) loaded from Brevo."
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_config_settings_view_form_brevo
+msgid "<i class=\"oi oi-arrow-right\"/> Discover the add-on"
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/res_config_settings.py:0
+msgid "Account %(email)s (%(company)s), plan: %(plan)s"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list_wizard__action
+msgid "Action"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_attribute_mapping__active
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list__active
+msgid "Active"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model,name:expodo_brevo.model_brevo_list_wizard
+msgid "Add contacts to Brevo lists"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.actions.act_window,name:expodo_brevo.action_brevo_list_wizard
+msgid "Add to a Brevo list"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields.selection,name:expodo_brevo.selection__brevo_list_wizard__action__add
+msgid "Add to these lists"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_attribute_mapping__import_back
+msgid "Also update Odoo"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_list_wizard_view_form
+msgid "Apply"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_list_view_form
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_list_view_search
+msgid "Archived"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.actions.act_window,name:expodo_brevo.action_brevo_attribute_mapping
+#: model:ir.ui.menu,name:expodo_brevo.menu_brevo_mapping
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_attribute_mapping_view_list
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_config_settings_view_form_brevo
+msgid "Attribute mapping"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_res_config_settings__brevo_auto_sync
+msgid "Automatic synchronization"
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_service.py:0
+#: model:ir.ui.menu,name:expodo_brevo.menu_brevo_root
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_config_settings_view_form_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_partner_view_form_brevo
+msgid "Brevo"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model,name:expodo_brevo.model_brevo_api_mixin
+msgid "Brevo API access"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_res_config_settings__brevo_api_key
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_config_settings_view_form_brevo
+msgid "Brevo API key"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list__brevo_id
+#: model:ir.model.fields,field_description:expodo_brevo.field_res_partner__brevo_id
+#: model:ir.model.fields,field_description:expodo_brevo.field_res_users__brevo_id
+msgid "Brevo ID"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_config_settings_view_form_brevo
+msgid "Brevo Marketing"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_attribute_mapping__attribute_id
+msgid "Brevo attribute"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_attribute_view_list
+msgid "Brevo attributes"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model,name:expodo_brevo.model_brevo_attribute
+msgid "Brevo contact attribute"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.actions.act_window,name:expodo_brevo.action_brevo_partners
+msgid "Brevo contacts"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_res_partner__brevo_error
+#: model:ir.model.fields,field_description:expodo_brevo.field_res_users__brevo_error
+msgid "Brevo error"
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_service.py:0
+msgid "Brevo error: %s"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_partner_view_search_brevo
+msgid "Brevo errors"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list__folder_name
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_list_view_search
+msgid "Brevo folder"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model,name:expodo_brevo.model_brevo_list
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_list_view_form
+msgid "Brevo list"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.actions.act_window,name:expodo_brevo.action_brevo_list
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list_wizard__list_ids
+#: model:ir.model.fields,field_description:expodo_brevo.field_res_partner__brevo_list_ids
+#: model:ir.model.fields,field_description:expodo_brevo.field_res_users__brevo_list_ids
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_list_view_list
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_list_wizard_view_form
+msgid "Brevo lists"
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_list.py:0
+msgid "Brevo refused to create the list %(name)s: %(error)s"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_res_partner__brevo_sync_state
+#: model:ir.model.fields,field_description:expodo_brevo.field_res_users__brevo_sync_state
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_partner_view_search_brevo
+msgid "Brevo status"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model,name:expodo_brevo.model_brevo_service
+msgid "Brevo synchronization engine"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model,name:expodo_brevo.model_brevo_sync_log
+msgid "Brevo synchronization log"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.actions.server,name:expodo_brevo.ir_cron_brevo_pull_changes_ir_actions_server
+msgid "Brevo: import changes and unsubscribes"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.actions.server,name:expodo_brevo.ir_cron_brevo_push_pending_ir_actions_server
+msgid "Brevo: send modified contacts"
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_service.py:0
+msgid "Bulk export"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_config_settings_view_form_brevo
+msgid ""
+"Campaigns with their statistics in Odoo, campaigns created and sent from "
+"Odoo, email activity on each contact, real time unsubscribes and bounces."
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_list_wizard_view_form
+msgid "Cancel"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_attribute__category
+msgid "Category"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.actions.act_window,help:expodo_brevo.action_brevo_attribute_mapping
+msgid "Choose which Odoo fields are sent to Brevo"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_config_settings_view_form_brevo
+msgid "Choose which Odoo fields go to which Brevo attributes."
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.actions.act_window,help:expodo_brevo.action_brevo_attribute_mapping
+msgid ""
+"Click \"Load Brevo attributes\" to read the attributes of your Brevo "
+"account. Usual fields are mapped automatically. First name and last name are"
+" filled from the contact name."
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model,name:expodo_brevo.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.ui.menu,name:expodo_brevo.menu_brevo_config
+msgid "Configuration"
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/res_config_settings.py:0
+msgid "Connected to Brevo"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_config_settings_view_form_brevo
+msgid "Connection"
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/res_config_settings.py:0
+msgid "Connection to Brevo failed: %s"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model,name:expodo_brevo.model_res_partner
+msgid "Contact"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list__partner_ids
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list_wizard__partner_ids
+#: model:ir.ui.menu,name:expodo_brevo.menu_brevo_contacts
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_list_view_form
+msgid "Contacts"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list__partner_count
+msgid "Contacts in Odoo"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,help:expodo_brevo.field_res_config_settings__brevo_import_unsubscribes
+msgid "Contacts unsubscribed in Brevo are added to the Odoo email blacklist."
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,help:expodo_brevo.field_brevo_attribute_mapping__import_back
+msgid ""
+"Copy the Brevo value back into this Odoo field when contacts are imported "
+"from Brevo (text fields only)."
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_list_view_form
+msgid "Create in Brevo"
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_list.py:0
+msgid "Create list %s in Brevo"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list__import_new_contacts
+msgid "Create new Brevo subscribers in Odoo"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_attribute__create_uid
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_attribute_mapping__create_uid
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list__create_uid
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list_wizard__create_uid
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_sync_log__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_attribute__create_date
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_attribute_mapping__create_date
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list__create_date
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_sync_log__create_date
+msgid "Date"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_api_mixin__display_name
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_attribute__display_name
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_attribute_mapping__display_name
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list__display_name
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list_wizard__display_name
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_service__display_name
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_sync_log__display_name
+#: model:ir.model.fields,field_description:expodo_brevo.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:expodo_brevo.field_res_partner__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.constraint,message:expodo_brevo.constraint_brevo_attribute_mapping_attribute_uniq
+msgid "Each Brevo attribute can only be mapped once."
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.actions.act_window,help:expodo_brevo.action_brevo_list
+msgid ""
+"Enter your API key in Configuration &gt; Settings, then use the \"Import "
+"lists from Brevo\" button."
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/res_config_settings.py:0
+msgid "Enter your Brevo API key first."
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_api.py:0
+msgid "Enter your Brevo API key in Brevo > Configuration > Settings first."
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields.selection,name:expodo_brevo.selection__brevo_sync_log__state__error
+#: model:ir.model.fields.selection,name:expodo_brevo.selection__res_partner__brevo_sync_state__error
+msgid "Error"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_sync_log_view_search
+msgid "Errors"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_config_settings_view_form_brevo
+msgid "Fields sent to Brevo"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_config_settings_view_form_brevo
+msgid ""
+"Fills the Brevo FIRSTNAME and LASTNAME attributes from the contact name."
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_config_settings_view_form_brevo
+msgid "Go further"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_api_mixin__id
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_attribute__id
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_attribute_mapping__id
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list__id
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list_wizard__id
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_service__id
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_sync_log__id
+#: model:ir.model.fields,field_description:expodo_brevo.field_res_config_settings__id
+#: model:ir.model.fields,field_description:expodo_brevo.field_res_partner__id
+msgid "ID"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_res_config_settings__brevo_import_unsubscribes
+msgid "Import Brevo unsubscribes"
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_service.py:0
+msgid "Import changes from Brevo"
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_list.py:0
+msgid "Import list members"
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_service.py:0
+msgid "Import lists"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_list_view_list
+msgid "Import lists from Brevo"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_list_view_list
+msgid "Import subscribers"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_list_view_form
+msgid "Import subscribers from Brevo"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.actions.act_window,help:expodo_brevo.action_brevo_list
+msgid "Import your Brevo lists, or create a new list"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_config_settings_view_form_brevo
+msgid ""
+"In Brevo: your name (top right) > SMTP & API > API keys > Generate a new API"
+" key."
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_partner_view_search_brevo
+msgid "In a Brevo list"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_res_partner__brevo_last_sync
+#: model:ir.model.fields,field_description:expodo_brevo.field_res_users__brevo_last_sync
+msgid "Last Brevo synchronization"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_attribute__write_uid
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_attribute_mapping__write_uid
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list__write_uid
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list_wizard__write_uid
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_sync_log__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_attribute__write_date
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_attribute_mapping__write_date
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list__write_date
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list_wizard__write_date
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_sync_log__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list__last_sync
+msgid "Last synchronization"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.ui.menu,name:expodo_brevo.menu_brevo_lists
+msgid "Lists"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_attribute_mapping_view_list
+msgid "Load Brevo attributes"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_sync_log__message
+msgid "Message"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,help:expodo_brevo.field_res_config_settings__brevo_auto_sync
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_config_settings_view_form_brevo
+msgid ""
+"Modified contacts that belong to a Brevo list are sent to Brevo every 15 "
+"minutes."
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_attribute__name
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list__name
+msgid "Name"
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_service.py:0
+msgid "No valid email address."
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_list_view_form
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_list_view_search
+msgid "Not in Brevo"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields.selection,name:expodo_brevo.selection__res_partner__brevo_sync_state__none
+msgid "Not sent"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_attribute_mapping__field_id
+msgid "Odoo field"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model,name:expodo_brevo.model_brevo_attribute_mapping
+msgid "Odoo field to Brevo attribute"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_sync_log__name
+msgid "Operation"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_sync_log__record_count
+msgid "Records"
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_service.py:0
+msgid "Remove from list %s"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields.selection,name:expodo_brevo.selection__brevo_list_wizard__action__remove
+msgid "Remove from these lists"
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_list.py:0
+msgid "Rename list %s"
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_service.py:0
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_list_view_form
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_list_view_list
+msgid "Send contacts to Brevo"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.actions.server,name:expodo_brevo.action_server_brevo_sync
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_partner_view_form_brevo
+msgid "Send to Brevo"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list_wizard__send_now
+msgid "Send to Brevo now"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_attribute_mapping__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.actions.act_window,name:expodo_brevo.action_brevo_settings
+#: model:ir.ui.menu,name:expodo_brevo.menu_brevo_settings
+msgid "Settings"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_res_config_settings__brevo_split_name
+msgid "Split the name into first name and last name"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_sync_log__state
+msgid "State"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_list__brevo_subscriber_count
+msgid "Subscribers in Brevo"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields.selection,name:expodo_brevo.selection__brevo_sync_log__state__success
+msgid "Success"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_config_settings_view_form_brevo
+msgid "Synchronization"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.actions.act_window,name:expodo_brevo.action_brevo_sync_log
+#: model:ir.ui.menu,name:expodo_brevo.menu_brevo_log
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_sync_log_view_form
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_sync_log_view_list
+msgid "Synchronization log"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields.selection,name:expodo_brevo.selection__res_partner__brevo_sync_state__done
+msgid "Synchronized"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_config_settings_view_form_brevo
+msgid "Test connection"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.constraint,message:expodo_brevo.constraint_brevo_attribute_name_uniq
+msgid "This Brevo attribute already exists."
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.constraint,message:expodo_brevo.constraint_brevo_list_brevo_id_uniq
+msgid "This Brevo list is already linked to another Odoo list."
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,help:expodo_brevo.field_res_partner__brevo_unsubscribed
+#: model:ir.model.fields,help:expodo_brevo.field_res_users__brevo_unsubscribed
+msgid ""
+"This contact is blacklisted for emails in Brevo (unsubscribe, complaint...)."
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields.selection,name:expodo_brevo.selection__res_partner__brevo_sync_state__pending
+msgid "To send"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,field_description:expodo_brevo.field_brevo_attribute__attr_type
+msgid "Type"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_config_settings_view_form_brevo
+msgid ""
+"Unsubscribed contacts in Brevo are added to the Odoo email blacklist, every "
+"hour."
+msgstr ""
+
+#. module: expodo_brevo
+#. odoo-python
+#: code:addons/expodo_brevo/models/brevo_service.py:0
+#: model:ir.model.fields,field_description:expodo_brevo.field_res_partner__brevo_unsubscribed
+#: model:ir.model.fields,field_description:expodo_brevo.field_res_users__brevo_unsubscribed
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_partner_view_search_brevo
+msgid "Unsubscribed in Brevo"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields.selection,name:expodo_brevo.selection__brevo_sync_log__state__warning
+msgid "Warning"
+msgstr ""
+
+#. module: expodo_brevo
+#: model:ir.model.fields,help:expodo_brevo.field_brevo_list__import_new_contacts
+msgid ""
+"When a contact subscribes to this list in Brevo (form, import...), it is "
+"created in Odoo at the next synchronization."
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_list_view_form
+msgid "e.g. Newsletter"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.res_config_settings_view_form_brevo
+msgid "xkeysib-..."
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_list_view_list
+msgid "Odoo contacts"
+msgstr ""
+
+#. module: expodo_brevo
+#: model_terms:ir.ui.view,arch_db:expodo_brevo.brevo_list_view_list
+msgid "Brevo subscribers"
+msgstr ""
